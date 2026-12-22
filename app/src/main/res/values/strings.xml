@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Spotify 状态栏沉浸</string>
+    <string name="xposed_description">让 Spotify 播放页面的顶部状态栏完全透明沉浸，去除顶部深色遮罩断层。</string>
+</resources>
