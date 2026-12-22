@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.agy.spotify.immersive"
+    namespace = "io.github.dsavdai.spotifyimmersive"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.agy.spotify.immersive"
+        applicationId = "io.github.dsavdai.spotifyimmersive"
         minSdk = 26
         targetSdk = 35
         versionCode = 1

@@ -1,2 +1,2 @@
 # Keep Xposed entry point
--keep class com.agy.spotify.immersive.MainHook { *; }
+-keep class io.github.dsavdai.spotifyimmersive.MainHook { *; }

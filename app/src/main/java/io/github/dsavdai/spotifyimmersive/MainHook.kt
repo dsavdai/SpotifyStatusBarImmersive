@@ -1,4 +1,4 @@
-package com.agy.spotify.immersive
+package io.github.dsavdai.spotifyimmersive
 
 import android.app.Activity
 import android.graphics.Color
